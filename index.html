@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ondes Pirates — CTF radio et SDR</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="intro" class="intro">
+  <div class="intro-box">
+    <div class="wave"></div>
+    <h1>ONDES PIRATES</h1>
+    <p class="sub">Presqu'île de Kervan, Finistère — nuit du 12 au 13 décembre — 02 h 47</p>
+    <p>Depuis trois semaines, un émetteur clandestin pollue les ondes de la presqu'île : une balise Morse, des tonalités sur les talkies, des chiffres lus par une voix de synthèse sur les ondes courtes… Le Centre de contrôle des émissions (fictif) a demandé de l'aide au radio-club local.</p>
+    <p>Tu es <b>F4KRV</b>, radioamateur et étudiant en cyber. Ton récepteur SDR tourne, ton carnet est ouvert. Écoute, décode, et trouve <b>d'où émet F0PIR</b> avant qu'il ne coupe tout.</p>
+    <p class="small">10 drapeaux au format <code>OP{...}</code>. Tout se passe dans ton navigateur (le son aide pour deux épreuves, mais n'est jamais obligatoire). Les lieux, indicatifs et personnes sont fictifs.</p>
+    <button id="start" class="btn big">Allumer le récepteur</button>
+  </div>
+</div>
+
+<div id="app" class="hidden">
+  <header class="topbar">
+    <span class="logo">📡 Station F4KRV</span>
+    <span class="session">Radio-club de Kervan · récepteur <b>SDR-RX 0,5 – 1766 MHz</b></span>
+    <span id="clock" class="clock">02:47</span>
+    <span class="score">Score : <b id="score">0</b> / 1350</span>
+  </header>
+  <div class="layout">
+    <nav class="dock" id="dock">
+      <button data-app="sdr" class="active">📻 Récepteur SDR</button>
+      <button data-app="docs">📒 Carnet de trafic</button>
+      <button data-app="term">⌨️ Terminal</button>
+      <button data-app="vm">📞 Messagerie</button>
+      <button data-app="gonio">🧭 Radiogoniométrie</button>
+      <button data-app="flags">🚩 Drapeaux</button>
+    </nav>
+    <main id="main">
+
+      <!-- RÉCEPTEUR -->
+      <section class="win" id="win-sdr">
+        <h2>📻 Récepteur SDR</h2>
+        <div class="row tuner">
+          <label>Fréquence</label>
+          <input id="freq" value="98.700" spellcheck="false" class="freqin">
+          <span class="unit">MHz</span>
+          <select id="mode">
+            <option>WFM</option><option>NFM</option><option>AM</option><option>USB</option><option>LSB</option><option>CW</option>
+          </select>
+          <button class="btn" id="tune">Accorder</button>
+          <button class="btn ghost" id="listen">🔊 Écouter</button>
+        </div>
+        <div class="smeter"><span>S</span><div class="bar"><div id="sbar"></div></div><span id="slabel">S0</span></div>
+        <canvas id="waterfall" width="900" height="300"></canvas>
+        <div class="axis"><span id="axl"></span><span id="axc"></span><span id="axr"></span></div>
+        <div class="decoder" id="decoder"><p class="mute">Accorde-toi sur une fréquence. Les fréquences intéressantes sont dans ton carnet.</p></div>
+      </section>
+
+      <!-- CARNET -->
+      <section class="win hidden" id="win-docs">
+        <h2>📒 Carnet de trafic — F4KRV</h2>
+        <div class="split">
+          <ul class="filelist" id="filelist"></ul>
+          <pre class="viewer" id="fileview">Sélectionne une page.</pre>
+        </div>
+      </section>
+
+      <!-- TERMINAL -->
+      <section class="win hidden" id="win-term">
+        <h2>⌨️ f4krv@shack:~</h2>
+        <pre class="term" id="termout">Station F4KRV — tape « help » pour la liste des commandes.
+</pre>
+        <div class="prompt"><span>f4krv@shack:~$</span><input id="termin" spellcheck="false" autocomplete="off"></div>
+      </section>
+
+      <!-- MESSAGERIE -->
+      <section class="win hidden" id="win-vm">
+        <h2>📞 Messagerie vocale — Kervan Télécom</h2>
+        <p class="hint">Serveur vocal interactif. Pour consulter une boîte à distance : son numéro, puis son code secret.</p>
+        <div class="phone">
+          <div class="row"><label>Numéro de la boîte</label><input id="vmnum" placeholder="02 98 .. .. .." spellcheck="false"></div>
+          <div class="row"><label>Code secret</label><input id="vmpin" placeholder="••••" spellcheck="false"><button class="btn" id="vmgo">Consulter</button></div>
+          <pre class="viewer" id="vmout">« Bienvenue sur la messagerie Kervan Télécom. Composez le numéro de la boîte à consulter. »</pre>
+        </div>
+      </section>
+
+      <!-- GONIO -->
+      <section class="win hidden" id="win-gonio">
+        <h2>🧭 Radiogoniométrie — 5 250 kHz</h2>
+        <p class="hint">Trois stations du radio-club ont relevé la direction de l'émetteur. Entre leurs relèvements (degrés vrais, 0 = nord, sens horaire) pour tracer les droites. Survole la carte pour lire les coordonnées.</p>
+        <div class="gonio">
+          <div>
+            <canvas id="map" width="720" height="520"></canvas>
+            <div class="coords" id="coords">—</div>
+          </div>
+          <div class="gside">
+            <div id="gonioform"></div>
+            <button class="btn" id="draw">Tracer</button>
+            <hr>
+            <h3>Couper l'émetteur</h3>
+            <p class="mute small">La console d'administration de F0PIR est joignable par paquet radio si on connaît le carré locator (6 caractères) où il se trouve et son mot de passe.</p>
+            <input id="loc" placeholder="Locator (ex. JN18du)" spellcheck="false">
+            <input id="pass" placeholder="Mot de passe" spellcheck="false">
+            <button class="btn" id="cut">Envoyer « tx off »</button>
+            <pre class="viewer small" id="cutout"></pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- DRAPEAUX -->
+      <section class="win hidden" id="win-flags">
+        <h2>🚩 Drapeaux</h2>
+        <div class="row"><input id="flagin" placeholder="OP{...}" spellcheck="false"><button class="btn" id="flaggo">Valider</button><span id="flagmsg"></span></div>
+        <div class="flaggrid" id="flaggrid"></div>
+        <button class="btn ghost small" id="reset">Remettre à zéro</button>
+      </section>
+
+    </main>
+  </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/radio.js"></script>
+<script src="js/apps.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+// Généré automatiquement — données du CTF Ondes Pirates
+window.OP_DATA = {
+ "flagHashes": {
+  "f1": "25ed9202d199024399d5412d6da0d83ff7e995274a87eb5e5ea8f65642912ede",
+  "f2": "215f01ea675ebc1b1dc662e241f8490788d55e8cbe4577058b9bb66b4bf94885",
+  "f3": "510b40d7865a72670b47c579202d024c4e3d3260bad9fe3a99acbb15b90b02ac",
+  "f4": "81e78a767571b919973637f63a8fb81b2e06cb1b113262ef23157020834d961b",
+  "f5": "7efb8b52919f6905b97f585add9d28df955e67f556ef7933198fdad1e5ddb757",
+  "f6": "0e27529f87442c920d2bb25e0dda947c2d08c99a4f8885f1d87176d7874ffb25",
+  "f7": "b4db67c32bc9e8e41dfda5858e27f599459a404b2aad212eb03ea4940c5e6fa0",
+  "f8": "c7c0c9067bd62fa8d5e30f15d02f32967482cce16bf5a92d6d22785b417babf9",
+  "f9": "c891186c505257f4aa216d5385508cd898eb913d30a9f287c4340487d14083c5",
+  "f10": "e9a48f4e05778a717cbe1f8914cbfd435bc9f6444106eaf48fef68c670d5436b"
+ },
+ "rds": [
+  "F2A7 00A8 E0CD 4B45",
+  "F2A7 20A0 4B65 7276",
+  "F2A7 00A9 E0CD 5256",
+  "F2A7 20A1 616E 2046",
+  "F2A7 20B0 6D73 6720",
+  "F2A7 00AA E0CD 414E",
+  "F2A7 20A2 4D20 3938",
+  "F2A7 00AB E0CD 464D",
+  "F2A7 20A3 2E37 202D",
+  "F2A7 20B1 4630 5049",
+  "F2A7 00A9 E0CD 5256",
+  "F2A7 20A4 206C 6120",
+  "F2A7 00AA E0CD 414E",
+  "F2A7 20A5 7261 6469",
+  "F2A7 20B2 523A 204F",
+  "F2A7 00AB E0CD 464D",
+  "F2A7 20A6 6F20 6465",
+  "F2A7 00A8 E0CD 4B45",
+  "F2A7 20A7 206C 6120",
+  "F2A7 20B3 507B 5241",
+  "F2A7 00AA E0CD 414E",
+  "F2A7 20A8 7072 6573",
+  "F2A7 00AB E0CD 464D",
+  "F2A7 20A9 7175 2769",
+  "F2A7 20B4 4449 4F54",
+  "F2A7 00A8 E0CD 4B45",
+  "F2A7 20AA 6C65 202D",
+  "F2A7 00A9 E0CD 5256",
+  "F2A7 20AB 206E 7569",
+  "F2A7 20B5 4558 5445",
+  "F2A7 00AB E0CD 464D",
+  "F2A7 20AC 7420 6D75",
+  "F2A7 00A8 E0CD 4B45",
+  "F2A7 20AD 7369 6361",
+  "F2A7 20B6 5F42 7D20",
+  "F2A7 00A9 E0CD 5256",
+  "F2A7 20AE 6C65 2020",
+  "F2A7 00AA E0CD 414E",
+  "F2A7 20AF 2020 2020",
+  "F2A7 20B7 2D20 6E65",
+  "F2A7 20B8 2070 6173",
+  "F2A7 20B9 2064 6966",
+  "F2A7 20BA 6675 7365",
+  "F2A7 20BB 7220 2020"
+ ],
+ "adsb": [
+  {
+   "icao": "39C4A1",
+   "raw": "*8D39C4A1201B04094A0820F42901;",
+   "cs": "F0PIR"
+  },
+  {
+   "icao": "3A1D37",
+   "raw": "*8D3A1D37204D0671C39C20D9609F;",
+   "cs": null
+  },
+  {
+   "icao": "3944F2",
+   "raw": "*8D3944F2200464B1D36CA060082D;",
+   "cs": "AFR1462"
+  },
+  {
+   "icao": "4CA87D",
+   "raw": "*8D4CA87D204994B450782066ED59;",
+   "cs": "RYR4TG"
+  },
+  {
+   "icao": "3C6589",
+   "raw": "*8D3C65892010C2392CD8205FC981;",
+   "cs": "DLH9KM"
+  },
+  {
+   "icao": "406B90",
+   "raw": "*8D406B902015A678C512E0FBC61D;",
+   "cs": "EZY81QK"
+  }
+ ],
+ "pulses": [
+  1050,
+  350,
+  350,
+  1050,
+  1050,
+  350,
+  1050,
+  350,
+  350,
+  1050,
+  350,
+  1050,
+  1050,
+  350,
+  1050,
+  350,
+  1050,
+  350,
+  350,
+  1050,
+  1050,
+  350,
+  350,
+  1050,
+  350,
+  1050,
+  1050,
+  350,
+  350,
+  1050,
+  1050,
+  350,
+  1050,
+  350,
+  1050,
+  350,
+  350,
+  1050,
+  350,
+  1050,
+  350,
+  1050,
+  350,
+  1050,
+  350,
+  1050,
+  1050,
+  350,
+  350,
+  10850
+ ],
+ "gateHash": "a4a77f750394b0797de0969ea2098c7b9d30e50ac1973067edcfb289dcf307bc",
+ "gateFlag": "6/cEJUzG5Dg0rMnM50PDLthN",
+ "tones": [
+  [
+   941,
+   1336
+  ],
+  [
+   697,
+   1336
+  ],
+  [
+   852,
+   1477
+  ],
+  [
+   852,
+   1336
+  ],
+  [
+   770,
+   1209
+  ],
+  [
+   770,
+   1477
+  ],
+  [
+   697,
+   1209
+  ],
+  [
+   697,
+   1477
+  ],
+  [
+   852,
+   1209
+  ],
+  [
+   770,
+   1336
+  ],
+  [
+   941,
+   1209
+  ],
+  [
+   852,
+   1209
+  ],
+  [
+   697,
+   1477
+  ],
+  [
+   697,
+   1209
+  ],
+  [
+   852,
+   1477
+  ],
+  [
+   941,
+   1477
+  ]
+ ],
+ "pinHash": "4a9356b65dca05d97d276a033fac79c1e231663d5ef96c0f07214b30376742e8",
+ "voicemail": "Ed4zxS6rYrwPTg8jdMkLt4NfRmmdUADMrkIkXReFwnxq8Tl1875g+U0VSjoHjE33wgBVHWnMMQU2ASVfQhEniT+zO9MuuWS+GAtKcVpv3rTCUBNXMYweayBJPlkXpOLIeqJ23n3/Pfd3LaioH+9epJFFRlAxkEIvREkqXlACL40k53bSOOp1tRxJSnNQ2QvhkVALWDqQTDUnTS4QVQY2jSvmdtg46nW4DlQPI0/ADLLCQQdPfpUNBWRAJ1UbRy2GavU33ynqcbYIU0rAn4wVoMJDB1k3lkIvxKgoX0ITJ8gF/TLfM68lqghVSjYfnkzxwloPUTGRCX1zW2vzl0dxyCKzZYZzwFGsXVcYZlHICuGOUEZNP54JL2NEa1NSRy+HI+B71TTqYaxdRAtxUckN4dg7bB1+2UwvJwFrBA9Vc9tqqmaDav0l6kwRXjMfnkH40wRsNwqMTGppTYiYQQIxyCbydsY8rWD5Hk8DZVneHOGSUBQdPZEFaWFTLhwXCi2MP/85lmz6KfkYU0p3SowVqJERClgt2QBqc1U5VURHJo0/61zVNaNjvw9CGSNPzQvhhlQTRX6aBGZhRzlVREd4yHqidot9iyn5TRVKPh/uV+/MESpYfpQDeydQPlUXEzfIPuE5wyuvdvVdRE1mTNhZrYc7C1Iq2QhqJ1EqQ0QCYowvszqRnmNovAlTD3ZNglmEhFcHXjvZD2onTC5DRAYljWSzlA1XwEGrHFcPYkqMQ+GtYR1pEawvR0JyFHFoIwe9EswC+ROZeA==",
+ "numbers": [
+  "51224",
+  "70072",
+  "33651",
+  "19810"
+ ],
+ "sigmf": "T1B7U0lHTUZfQkFWQVJEfQ==",
+ "aprsTele": [
+  "T#001,079,080,123,065,080,00000000",
+  "T#002,082,083,095,084,069,00000000",
+  "T#003,076,069,077,069,084,00000000",
+  "T#004,082,073,069,125,032,00000000"
+ ],
+ "gonio": [
+  {
+   "name": "A — Phare de Lanvéoc-Nord (F4KRV)",
+   "lat": 48.455,
+   "lon": -4.455,
+   "brg": 142.5
+  },
+  {
+   "name": "B — Mairie de Kerlouan-Sud (F5GBA)",
+   "lat": 48.205,
+   "lon": -4.51,
+   "brg": 53.5
+  },
+  {
+   "name": "C — Relais du Menez (F1MZN)",
+   "lat": 48.405,
+   "lon": -4.045,
+   "brg": 240.5
+  }
+ ],
+ "finalHash": "64d495e7766a8148503720a8431b8792f5c8b850575701bb63546f4058627180",
+ "final": "p13YoiI+xB0CF2znAFrL26YLMXC115WbADUdMpvLUckq462SHmDMJyQXRM1ja+bhhq2YMTQ0ZMsXl8ZueC4QoAe7+5QZBuRoNBBBzC5y6fuGvMoxIz5u1UMwCmA0RbIpCbHhkxMf82gWB3DhETv0tZq9ziIydzuxaXRPfngRBeEQoebtVkrVEHACEp1zO+zaj+iYBQQVIZtXZF9gD0JR4Qqg8IkYD6EkP1lHhSVy67LVKjjEdxJPm6DdIgkLMTjPKt61x0hK9TBwWEbOSTunUXyl0SMkPm7VQzcANSih2OVK3p+yGA+hi/lGVcEzfqfhkOjKNTkzIcgWJk8wNAMS5UTutZIYD6E+OVJJxC9+p/6apt+T/yVkmwIhTyI3FwWgAPPgiVYJ6S09Xk6IIGni543ksiU5MiHaDSAKLjYHUfQBuvGSE0rkJiRFRYgnfvLq1avQk/05ZMhNdCMheBAQ5A27tZcfGOA8NRdTjyZo87KBvd1+XV1FyQIkCiEtQhfpCrX5x0xKzhgrcRD4CknY3rqL+RweBETG",
+ "cw": "daSvt6NUxcwpGlXx/YeBk6J2GJYvWWlL8+CJUwWKhXIDsa63v0PerSQMVfqChZzhvxBplA==",
+ "paint": "bKKCxKVH0Lg/GirniJ6Glf8="
+};
