@@ -6,7 +6,7 @@ CTF jouable entièrement dans le navigateur, sur le thème de la **radio logicie
 
 ## Jouer
 
-- En ligne : activer GitHub Pages sur la branche `main`, puis ouvrir https://vbenji23.github.io/-ondes-pirates-ctf/
+- En ligne : activer GitHub Pages sur la branche `main`, puis ouvrir https://vbenji23.github.io/-ondes-pirates-ctf/  site est en ligne sur https://vbenji23.github.io/-ondes-pirates-ctf/
 - En local : ouvrir `index.html` dans un navigateur récent (ou `python3 -m http.server`)
 
 ## La station
